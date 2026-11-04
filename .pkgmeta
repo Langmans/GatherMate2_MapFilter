@@ -1,0 +1,21 @@
+package-as: GatherMate2_MapFilter
+
+# Ace3 comes with GatherMate2, which this addon requires; only the map button library is embedded.
+externals:
+  # The world map button's place: one row with Blizzard's and other addons' map buttons;
+  # github.com/TheKrowi/Krowi_WorldMapButtons, BSD-3-Clause, pinned to the commit of its tag 1.4.12
+  # (the same one Beastkeeper embeds).
+  Libs/Krowi_WorldMapButtons:
+    url: https://github.com/TheKrowi/Krowi_WorldMapButtons.git
+    commit: 8c6eee65fecf8d3a70423993a16d538d0a3dcb0a
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - annotations
+  - coverage
+  - tests
+  - gathermate2_mapfilter-dev-1.rockspec
+  - stylua.toml

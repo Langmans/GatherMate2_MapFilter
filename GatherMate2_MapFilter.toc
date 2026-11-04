@@ -1,0 +1,13 @@
+## Interface: 11509, 16001
+## Title: GatherMate2 Map Filter
+## Notes: A button on the world map with a menu to show or hide GatherMate2's nodes, one by one or a whole profession at once.
+## Author: Langmans
+## Version: @project-version@
+## Dependencies: GatherMate2
+## X-License: MIT
+## IconTexture: Interface\AddOns\GatherMate2\Artwork\Icon.tga
+
+Libs\Krowi_WorldMapButtons\Krowi_WorldMapButtons.xml
+
+Locales\enUS.lua
+MapFilter.lua
