@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" font-family="Verdana, Segoe UI, Arial, sans-serif" font-size="12">
+  <title>The world map with GatherMate2's icons, the map button in the row of world map buttons, and its menu: World Map Icons, then a submenu per profession with a count; the Mining submenu open with Select All and a box per node</title>
+  <defs>
+    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6b6a45"/>
+      <stop offset="1" stop-color="#4a5236"/>
+    </linearGradient>
+    <linearGradient id="menu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151515" stop-opacity="0.97"/>
+      <stop offset="1" stop-color="#0a0a0a" stop-opacity="0.97"/>
+    </linearGradient>
+    <!-- GatherMate2's pins, drawn plain: a herb and an ore -->
+    <g id="herb">
+      <circle r="7" fill="#1f3d14" stroke="#000000" stroke-width="1"/>
+      <path d="M0 5 C-5 1 -4 -5 0 -6 C4 -5 5 1 0 5 Z" fill="#6fcf4a"/>
+    </g>
+    <g id="ore">
+      <circle r="7" fill="#3d2a14" stroke="#000000" stroke-width="1"/>
+      <path d="M0 -5 L5 0 L0 5 L-5 0 Z" fill="#e0b050"/>
+    </g>
+    <style>
+      .col { fill: #d8d8e0; font-size: 14px; font-weight: bold; }
+      .label { fill: #8a8fa3; font-size: 11px; }
+      .mapBtn { fill: #1a1a1a; stroke: #6a6a6a; stroke-width: 1.5; }
+      .ours { fill: #1a1a1a; stroke: #ffd100; stroke-width: 2; }
+      .menuBox { fill: url(#menu); stroke: #5a5a5a; stroke-width: 1; }
+      .item { fill: #ffffff; }
+      .itemOff { fill: #ffffff; }
+      .hl { fill: #ffffff; fill-opacity: 0.12; }
+      .check { fill: #1d1d1d; stroke: #8a8a8a; stroke-width: 1; }
+      .tick { fill: none; stroke: #ffd100; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .divider { stroke: #4a4a4a; stroke-width: 1; }
+      .arrow { fill: #d8d8e0; }
+      .zone { fill: #ffd100; font-size: 13px; paint-order: stroke; stroke: #000000; stroke-width: 3; }
+    </style>
+  </defs>
+  <rect width="880" height="420" rx="12" fill="#1b1d26"/>
+
+  <text class="col" x="20" y="36">Left-click the map button: a menu per profession</text>
+
+  <!-- A piece of the world map -->
+  <rect x="20" y="52" width="580" height="340" fill="url(#land)"/>
+  <path d="M20 300 C120 280 170 330 260 320 C330 312 360 360 420 392 L20 392 Z" fill="#2f5a6e"/>
+  <path d="M440 52 C470 120 520 140 600 150 L600 52 Z" fill="#7d7350" fill-opacity="0.6"/>
+  <text class="zone" x="40" y="80">Un'Goro Crater</text>
+
+  <use href="#herb" x="90" y="140"/><use href="#herb" x="150" y="190"/><use href="#herb" x="230" y="120"/>
+  <use href="#herb" x="300" y="230"/><use href="#herb" x="120" y="250"/><use href="#herb" x="380" y="170"/>
+  <use href="#ore" x="200" y="160"/><use href="#ore" x="270" y="270"/><use href="#ore" x="340" y="110"/>
+  <use href="#ore" x="420" y="250"/><use href="#ore" x="70" y="210"/>
+
+  <!-- The row of world map buttons other addons share; the plugin's sits in it -->
+  <circle class="mapBtn" cx="510" cy="74" r="13"/><circle cx="510" cy="74" r="5" fill="#6a6a6a"/>
+  <circle class="mapBtn" cx="542" cy="74" r="13"/><rect x="536" y="68" width="12" height="12" fill="#6a6a6a"/>
+  <circle class="ours" cx="574" cy="74" r="13"/>
+  <path d="M567 81 L579 69 M575 66 L583 72" stroke="#c8c8c8" stroke-width="2.5" stroke-linecap="round"/>
+  <use href="#ore" x="569" y="78" transform="translate(569,78) scale(0.55) translate(-569,-78)"/>
+
+  <!-- The menu -->
+  <rect class="menuBox" x="400" y="94" width="196" height="160" rx="4"/>
+  <rect class="check" x="410" y="105" width="13" height="13" rx="2"/>
+  <path class="tick" d="M412 111 L416 115 L421 107"/>
+  <text class="item" x="430" y="116">World Map Icons</text>
+  <line class="divider" x1="408" y1="128" x2="588" y2="128"/>
+  <text class="item" x="414" y="150">Herbalism (27/27)</text><path class="arrow" d="M580 142 L585 146 L580 150 Z"/>
+  <rect class="hl" x="402" y="160" width="192" height="22"/>
+  <text class="item" x="414" y="176">Mining (6/9)</text><path class="arrow" d="M580 168 L585 172 L580 176 Z"/>
+  <text class="item" x="414" y="202">Fishing (9/9)</text><path class="arrow" d="M580 194 L585 198 L580 202 Z"/>
+  <text class="item" x="414" y="228">Treasure (4/12)</text><path class="arrow" d="M580 220 L585 224 L580 228 Z"/>
+
+  <!-- The Mining submenu: Select All, then a box per node -->
+  <rect class="menuBox" x="600" y="160" width="210" height="246" rx="4"/>
+  <rect class="check" x="610" y="171" width="13" height="13" rx="2"/>
+  <text class="item" x="630" y="182">Select All</text>
+  <line class="divider" x1="608" y1="194" x2="802" y2="194"/>
+
+  <rect class="check" x="610" y="203" width="13" height="13" rx="2"/><text class="itemOff" x="630" y="214">Copper Vein</text>
+  <rect class="check" x="610" y="225" width="13" height="13" rx="2"/><text class="itemOff" x="630" y="236">Tin Vein</text>
+  <rect class="check" x="610" y="247" width="13" height="13" rx="2"/><text class="itemOff" x="630" y="258">Silver Vein</text>
+  <rect class="check" x="610" y="269" width="13" height="13" rx="2"/><path class="tick" d="M612 275 L616 279 L621 271"/><text class="item" x="630" y="280">Iron Deposit</text>
+  <rect class="check" x="610" y="291" width="13" height="13" rx="2"/><path class="tick" d="M612 297 L616 301 L621 293"/><text class="item" x="630" y="302">Gold Vein</text>
+  <rect class="check" x="610" y="313" width="13" height="13" rx="2"/><path class="tick" d="M612 319 L616 323 L621 315"/><text class="item" x="630" y="324">Mithril Deposit</text>
+  <rect class="check" x="610" y="335" width="13" height="13" rx="2"/><path class="tick" d="M612 341 L616 345 L621 337"/><text class="item" x="630" y="346">Truesilver Deposit</text>
+  <rect class="check" x="610" y="357" width="13" height="13" rx="2"/><path class="tick" d="M612 363 L616 367 L621 359"/><text class="item" x="630" y="368">Small Thorium Vein</text>
+  <rect class="check" x="610" y="379" width="13" height="13" rx="2"/><path class="tick" d="M612 385 L616 389 L621 381"/><text class="item" x="630" y="390">Rich Thorium Vein</text>
+
+  <text class="label" x="620" y="80">Right-click: all icons off or on</text>
+  <text class="label" x="620" y="96">(the button greys while they are off)</text>
+  <text class="label" x="620" y="124">Select All: the whole profession</text>
+  <text class="label" x="620" y="140">at once; each node on its own below</text>
+</svg>

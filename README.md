@@ -8,6 +8,8 @@ A button on the world map for [GatherMate2](https://www.curseforge.com/wow/addon
   submenu, **Select All** shows or hides the whole profession at once, and every node can be
   ticked on or off by itself.
 
+![The world map with GatherMate2's herb and ore icons, the map button in the row of world map buttons, and its menu: World Map Icons, then Herbalism, Mining, Fishing and Treasure each with a count; the Mining submenu open with Select All and a box per node, the three lowest veins unticked.](media/menu.svg)
+
 The button sits in the row of world map buttons that other addons share through
 Krowi_WorldMapButtons, so it does not overlap them. Its icon is greyed while the icons are off.
 

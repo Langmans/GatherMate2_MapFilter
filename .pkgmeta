@@ -16,6 +16,7 @@ manual-changelog:
 ignore:
   - annotations
   - coverage
+  - media
   - tests
   - gathermate2_mapfilter-dev-1.rockspec
   - stylua.toml
