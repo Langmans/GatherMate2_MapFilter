@@ -55,3 +55,14 @@ local KrowiWorldMapButtons = {}
 ---@param templateType string
 ---@return Button
 function KrowiWorldMapButtons:Add(templateName, templateType) end
+
+---The namespace the addon's files share.
+---@class AddonNamespace: AceEvent-3.0
+---@field Log fun(category: string, text: string, problem: string?)
+
+---_DebugLog's global (a window of log tabs); nil when it is not loaded.
+---@class DebugLogApi
+---@field DebugLog fun(tab: string, format: string, ...: string) adds a line to the tab, made on first use
+
+---@type DebugLogApi?
+DLAPI = nil

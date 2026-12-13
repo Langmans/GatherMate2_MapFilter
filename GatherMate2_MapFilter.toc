@@ -4,10 +4,12 @@
 ## Author: Langmans
 ## Version: @project-version@
 ## Dependencies: GatherMate2
+## OptionalDeps: _DebugLog
 ## X-License: MIT
 ## IconTexture: Interface\AddOns\GatherMate2\Artwork\Icon.tga
 
 Libs\Krowi_WorldMapButtons\Krowi_WorldMapButtons.xml
 
 Locales\enUS.lua
+Debug.lua
 MapFilter.lua

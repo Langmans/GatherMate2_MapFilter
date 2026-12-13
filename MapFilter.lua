@@ -82,6 +82,7 @@ end
 local function ToggleMap()
     local profile = Profile()
     profile.showWorldMap = not profile.showWorldMap
+    ns.Log("map", profile.showWorldMap and "icons shown" or "icons hidden")
     Changed()
     return REFRESH
 end
@@ -97,6 +98,7 @@ end
 local function ToggleNode(node)
     local filter = Profile().filter[node.nodeType]
     filter[node.id] = not filter[node.id]
+    ns.Log("filter", node.name .. (filter[node.id] and " shown" or " hidden"))
     Changed()
     return REFRESH
 end
@@ -127,6 +129,7 @@ local function ToggleAll(profession)
     for _, node in ipairs(profession.nodes) do
         filter[node.id] = show
     end
+    ns.Log("filter", ("all of %s %s"):format(profession.name, show and "shown" or "hidden"))
     Changed()
     return REFRESH
 end
@@ -212,6 +215,7 @@ function ns:PLAYER_LOGIN()
     button:SetScript("OnClick", OnClick)
     Refresh()
     self:RegisterMessage(CONFIG_CHANGED, Refresh)
+    self.Log("start", "map button")
 end
 
 ns:RegisterEvent("PLAYER_LOGIN")

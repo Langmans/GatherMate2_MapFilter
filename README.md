@@ -29,6 +29,9 @@ first time the menu opens.
 
 Krowi_WorldMapButtons is embedded through the `.pkgmeta` externals; Ace3 comes with GatherMate2.
 
+With _DebugLog installed, `Debug.lua` logs what the button and menu change in a tab of its own under
+`/dl`.
+
 ## Development
 
 `tests/setup-lua.ps1` installs Lua 5.1, busted, luacov and StyLua into `.lua\`. Then:
