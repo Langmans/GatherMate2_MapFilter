@@ -13,6 +13,10 @@ A button on the world map for [GatherMate2](https://www.curseforge.com/wow/addon
 The button sits in the row of world map buttons that other addons share through
 Krowi_WorldMapButtons, so it does not overlap them. Its icon is greyed while the icons are off.
 
+> [!NOTE]
+> **Inspiration:** GatherMate2 World Map Toggle, which didn't work on Classic for me. This is my
+> own take, with Krowi's world map buttons and a filter per node.
+
 For Classic Era and WoW: Forever. Requires GatherMate2.
 
 ## How it works
