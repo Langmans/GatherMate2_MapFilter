@@ -3,6 +3,7 @@
 ## Notes: A button on the world map with a menu to show or hide GatherMate2's nodes, one by one or a whole profession at once.
 ## Author: Langmans
 ## Version: @project-version@
+## Category: Map
 ## Dependencies: GatherMate2
 ## OptionalDeps: _DebugLog
 ## X-License: MIT
